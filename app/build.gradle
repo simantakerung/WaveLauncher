@@ -1,0 +1,3 @@
+plugins{id 'com.android.application'}
+android{namespace 'com.simanta.launcher';compileSdk 34
+ defaultConfig{applicationId 'com.simanta.launcher';minSdk 21;targetSdk 34;versionCode 1;versionName '1.0'}}
